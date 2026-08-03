@@ -27,6 +27,6 @@ gh extension install github/gh-aw
 gh aw add-wizard githubnext/agentics/daily-repo-status
 # ---
 gh aw run daily-repo-status
-gh aw status
+gh aw status daily-repo-status
 gh aw compile daily-repo-status
 ```
