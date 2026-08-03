@@ -24,7 +24,6 @@ gh auth login
 gh auth status
 gh repo list
 gh extension install github/gh-aw
-gh auth status
 gh aw add-wizard githubnext/agentics/daily-repo-status
-gh aw run daily-repo-status --repo gerassimos/pg-gh-f2 --engine copilot
+gh aw run daily-repo-status --repo gerassimos/pg-gh-3 --engine copilot
 ```
