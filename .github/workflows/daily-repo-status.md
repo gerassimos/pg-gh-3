@@ -6,7 +6,6 @@ description: |
   and project recommendations.
 
 on:
-  schedule: 0 0 1 * *
   workflow_dispatch:
 
 permissions:

@@ -25,6 +25,8 @@ gh auth status
 gh repo list
 gh extension install github/gh-aw
 gh aw add-wizard githubnext/agentics/daily-repo-status
-# run the workflow with the following command 
+# ---
 gh aw run daily-repo-status
+gh aw status
+gh aw compile daily-repo-status
 ```
