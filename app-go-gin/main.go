@@ -23,5 +23,5 @@ func main() {
 		c.String(http.StatusOK, "ok")
 	})
 
-	_ = r.Run(":8081")
+	_ = r.Run(":8080")
 }
